@@ -1,34 +1,27 @@
-<div align="center">
-
-  <!-- Главный баннер / GIF с аурой -->
-  <img src="./assets/image.png" width="100%" max-height="300px" style="object-fit: cover; border-radius: 8px; transform: scale(0.5)" />
-
-  <br/><br/>
-
-  <h1>
-    <img src="./assets/tick-icon.gif" width="38" /> 
-    Hi, I'm Ayate
-  </h1>
-
-  <p><i>Premium Frontend</i></p>
-
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=AyateAgh&label=Profile%20Views&color=555555&style=flat-square" alt="Profile Views" />
-  </p>
-
-</div>
-
----
-
-### <img src="./assets/crown-icon.gif" width="28" /> About Me
-
-* 🎓 **Education:** Information Technology Student
-* 💻 **Focus:** Frontend Web Development
-* ⚡ **Passion:** Clean Architecture, Dark UI Design & High Performance
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <h1>
+        <img src="./assets/tick-icon.gif" width="30" /> Hi, I'm Ayate
+      </h1>
+      <p><img src="./assets/crown-icon.gif" width="20" /><b>Frontend & Web Developer</b></p>
+      <p><i>"Design is determined by how it works, not just looks."</i></p>
+      <hr/>
+      <p>🎓 <b>Education:</b> Information Technology Student</p>
+      <p>💻 <b>Focus:</b> Clean Architecture & Web Development</p>
+      <p>⚡ <b>Passion:</b> Dark UI Design & High Performance</p>
+      <br/>
+      <img src="https://komarev.com/ghpvc/?username=AyateAgh&label=Profile%20Views&color=1e1e2e&style=flat-square" />
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/image.png" width="260" alt="Avatar / Banner" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### <img src="./assets/arrow-icon.gif" width="28" /> Tech Stack
+### <img src="./assets/arrow-icon.gif" width="24" /> Tech Stack
 
 #### 🌐 Languages & Frontend
 <p>
