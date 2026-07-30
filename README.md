@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Главный баннер / GIF с аурой -->
-  <img src="./assets/image.png" width="100%" max-height="300px" style="object-fit: cover; border-radius: 8px;" />
+  <img src="./assets/image.png" width="100%" max-height="300px" style="object-fit: cover; border-radius: 8px; transform: scale(0.5)" />
 
   <br/><br/>
 
@@ -10,7 +10,7 @@
     Hi, I'm Ayate
   </h1>
 
-  <p><i>"UX is not a feature. It's the whole point."</i></p>
+  <p><i>Premium Frontend</i></p>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=AyateAgh&label=Profile%20Views&color=555555&style=flat-square" alt="Profile Views" />
